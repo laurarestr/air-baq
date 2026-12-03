@@ -1,5 +1,4 @@
-# AIR-BAQ: PM2.5 exposure risk in Barranquilla, Colombia (2019–2025)
-
+# AIR-BAQ: A Rule-Based Python Tool for Classifying Daily PM2.5 and Exposure Risk in Barranquilla, Colombia (2019–2025) 
 A rule-based Python tool that combines daily PM2.5 from three public monitoring stations (SISAIRE–IDEAM: Policía, Tres Ave Marías and Juan Mina) with daily ERA5 reanalysis weather (Open-Meteo) to classify each day by air quality index, dispersion conditions and a three-level exposure risk, and to recommend dust controls for construction sites.
 
 ## Key findings
